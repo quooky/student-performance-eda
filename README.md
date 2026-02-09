@@ -6,6 +6,8 @@
 
 Exploratory data analysis of the [Student Academic Performance Dataset](https://www.kaggle.com/datasets/therohithanand/student-academic-performance-dataset) (1000 students, 14 features). The analysis covers data cleaning, feature engineering, visual exploration, and statistical hypothesis testing.
 
+For the comprehensive report, see the [full PDF report](Finalproject___EDA_Student_academic_performence-1.pdf).
+
 ## Key Findings
 
 - No single feature shows strong predictive power for the target variable (`final_result`)
